@@ -48,7 +48,7 @@ jobs:
         run: mdbook build
 
       - name: Hosila Sahifalarni yuklaş
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: book
 
