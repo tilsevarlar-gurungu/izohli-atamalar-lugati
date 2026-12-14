@@ -23,3 +23,4 @@
 * [Rusum](terms/convention.md)
 * [Suniy Ong](terms/artificial-intelligence.md)
 * [Tön](terms/theme.md)
+* [Yursa-zarar](terms/zugzwang.md)
